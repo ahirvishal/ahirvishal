@@ -12,6 +12,6 @@ I build and operate cloud platforms with a focus on reliable deployments, infras
 
 ### Selected projects
 
-- **[Task app source](https://github.com/ahirvishal/task-app-source-repo)** — a small Python app with a Dockerfile and GitHub Actions workflow.
-- **[Task app deployment](https://github.com/ahirvishal/task-app-deploy-repo)** — Kubernetes Deployment and Service manifests.
-- **[Jenkins pipeline](https://github.com/ahirvishal/jenkins)** — an earlier pipeline example from my CI/CD learning.
+- **[Flask container and CI demo](https://github.com/ahirvishal/task-app-source-repo)** — a small Flask service, Dockerfile, and GitHub Actions workflow that builds and pushes an image.
+- **[Kubernetes deployment demo](https://github.com/ahirvishal/task-app-deploy-repo)** — one-replica Deployment and NodePort Service manifests for the Flask image.
+- **[Jenkins pipeline example](https://github.com/ahirvishal/jenkins)** — an earlier CI/CD learning project.
