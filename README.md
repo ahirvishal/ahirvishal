@@ -15,7 +15,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ![Vishal Ahir — DevOps and Site Reliability Engineer](assets/vishal-banner.svg)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -49,7 +81,6 @@
 
 
 
-**Senior DevOps / SRE Engineer** · **Senior Associate – Projects at Cognizant**
 
 
 
@@ -66,72 +97,4 @@
 
 
 
-Cloud platforms · Kubernetes · Delivery automation · Observability
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-[Explore my work](#-featured-work) · [My toolbox](#-toolbox) · [Education](#-education)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
----
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-I’m based in Cleveland, Ohio, with about seven years of experience building and operating cloud infrastructure. I focus on repeatable delivery, resilient platforms, and service recovery that can be verified from a user’s point of view.
+**Senior DevOps / SRE Engineer at Cognizant Technology Solutions**
